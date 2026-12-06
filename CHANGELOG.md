@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.3.2] - 2026-12-06
+### Fixed
+- Recortadas limpiamente las figuras `RM I-I #31` (cuadrícula inclinada completa sin texto encima), `#35` y `RM I-II #49`.
+- Añadido `backdrop-filter: blur(24px)` en `header.app-header` para el tema OLED y scroll automático al inicio al abrir un banco en móvil.
+
 ## [2.3.1] - 2026-12-06
 ### Changed
 - Extraídas las 5 alternativas a texto en Biología II, Psicología UNT y cientos de preguntas de RM, Física, Matemática, Química y Enunciado Incluido mediante OCR en español, manteniendo las claves exactas (`data-correct`) del HTML original.
