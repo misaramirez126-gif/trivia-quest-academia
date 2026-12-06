@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.2.1] - 2026-12-06
+### Changed
+- Eliminados todos los `ring-*` y `border-*` restantes en pestañas, tarjetas, opciones e iconos.
+- Suavizados los fondos oscuros OLED y botones hacia tonos translúcidos suaves sin colores sólidos agresivos y sin morado.
+
 ## [2.2.0] - 2026-12-06
 ### Added
 - Integración completa de los **11 bancos de Escritorio\bancos** (2,572 preguntas únicas nuevas, ~3,900+ preguntas en total sin repeticiones) mediante carga modular bajo demanda (`banks/*.js`):
