@@ -1,12 +1,17 @@
 # Changelog
 
+## [2.2.0] - 2026-12-06
+### Added
+- Integración completa de los **11 bancos de Escritorio\bancos** (2,572 preguntas únicas nuevas, ~3,900+ preguntas en total sin repeticiones) mediante carga modular bajo demanda (`banks/*.js`):
+  - **Razonamiento Verbal:** Enunciado Incluido (I–IV) y Lengua y Literatura (Partes 1–9).
+  - **Razonamiento Matemático y Matemática:** RM II-I a IV-III (con enunciado en texto arriba y figuras recortadas abajo) + Matemática CAEPU (Partes 1–9).
+  - **Ciencias:** Psicología UNT (I–III) y Banco I, Biología Tumbes (I–II), Química Tumbes (II–IV) y Teórico (1–2), Física (I–II).
+  - **Conocimientos Generales:** Historia (Sem 1–6), Geografía y Astronomía (Sem 1–6) y Economía (I–II).
+
 ## [2.1.0] - 2026-12-06
 ### Changed
-- Eliminados todos los bordes de cuadros de texto, tarjetas y botones de opciones, y reemplazados los tonos morados/violetas por acentos cian, esmeralda y ámbar.
-- Añadidos **3 temas seleccionables** en la barra superior (`OLED` negro puro por defecto, `AeroGlass Oscuro` y `AeroGlass Claro`) con persistencia en `localStorage`.
-- Añadidas animaciones fluidas para botones y tarjetas (`card-stagger`, `arcade-btn`), apertura y cierre de bancos (`bank-open`, `bank-close`), y selección de respuesta correcta (`anim-correct`) o incorrecta (`animate-shake`).
+- Diseño OLED negro puro sin bordes y sin tonos morados, con 3 temas (`OLED`, `Aero Oscuro`, `Aero Claro`) y animaciones completas.
 
 ## [2.0.0] - 2026-12-06
 ### Added
-- 172 preguntas de Razonamiento Matemático (`RM I-I` a `RM I-IV`) con 33 figuras originales recortadas de los PDFs y procedimientos paso a paso (`#feedback-proc`).
-- Sistema completo de iconos vectorizados SVG (`VECTOR_ICONS`, `svgIcon`, `emojiToVector`).
+- 172 preguntas de RM (`RM I-I` a `RM I-IV`) con figuras recortadas y procedimientos + iconos vectorizados SVG.
