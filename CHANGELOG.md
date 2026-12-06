@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.3.5] - 2026-12-06
+### Added
+- **Procedimientos paso a paso en el 100% de las preguntas**: todas las preguntas de Matemática, RM, Física, Química, Razonamiento Verbal (Analogías, Sinónimos, Antónimos, Tecnolectos, Enunciado Incluido, Lengua) y Cultura General/Ciencias ahora muestran su procedimiento o explicación clara al responder.
+- **Series Verbales (152 ejercicios únicos)**: añadidos 4 nuevos bancos (`rv_sv_1` a `rv_sv_4`) en Razonamiento Verbal con procedimiento completo y sin duplicados.
+
 ## [2.3.4] - 2026-12-06
 ### Added
 - 5 nuevos bancos de Historia (Semanas 7 a 11: Virreinato, Independencia, Fundación de la República, Civilismo y Oncenio–Belaunde) con 199 preguntas verificadas.
