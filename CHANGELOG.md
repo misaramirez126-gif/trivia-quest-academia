@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.3.4] - 2026-12-06
+### Added
+- 5 nuevos bancos de Historia (Semanas 7 a 11: Virreinato, Independencia, Fundación de la República, Civilismo y Oncenio–Belaunde) con 199 preguntas verificadas.
+- 4 nuevos bancos de Geografía (Semanas 7, 9, 10 y 11: Climatología, Geografía Política, Geopolítica y Geografía Económica) con 157 preguntas verificadas sin duplicados.
+
 ## [2.3.3] - 2026-12-06
 ### Fixed
 - Configurada firma persistente (`release.jks` en GitHub Secrets) para los APK de Android, permitiendo actualizar versiones OTA directamente encima de la app instalada sin necesidad de desinstalar.
