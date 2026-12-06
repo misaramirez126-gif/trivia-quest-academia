@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.3.3] - 2026-12-06
+### Fixed
+- Configurada firma persistente (`release.jks` en GitHub Secrets) para los APK de Android, permitiendo actualizar versiones OTA directamente encima de la app instalada sin necesidad de desinstalar.
+
 ## [2.3.2] - 2026-12-06
 ### Fixed
 - Recortadas limpiamente las figuras `RM I-I #31` (cuadrícula inclinada completa sin texto encima), `#35` y `RM I-II #49`.
