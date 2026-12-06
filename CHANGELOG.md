@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.3.1] - 2026-12-06
+### Changed
+- Extraídas las 5 alternativas a texto en Biología II, Psicología UNT y cientos de preguntas de RM, Física, Matemática, Química y Enunciado Incluido mediante OCR en español, manteniendo las claves exactas (`data-correct`) del HTML original.
+- Recortadas únicamente las figuras geométricas debajo del enunciado en texto, conservando la imagen completa solo cuando las expresiones matemáticas/químicas no pueden representarse limpiamente en texto.
+
 ## [2.3.0] - 2026-12-06
 ### Added
 - **Actualización OTA en Web:** Comprobación automática contra `version.json` con aviso modal para recargar la página cuando exista una nueva versión.
