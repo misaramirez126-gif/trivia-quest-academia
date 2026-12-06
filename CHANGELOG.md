@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.3.0] - 2026-12-06
+### Added
+- **Actualización OTA en Web:** Comprobación automática contra `version.json` con aviso modal para recargar la página cuando exista una nueva versión.
+- **Actualización OTA en Android:** Puente nativo (`AndroidUpdater`) para detectar nuevos releases de GitHub, descargar el `.apk` con barra de progreso e iniciar la instalación automática.
+
 ## [2.2.1] - 2026-12-06
 ### Changed
 - Eliminados todos los `ring-*` y `border-*` restantes en pestañas, tarjetas, opciones e iconos.
