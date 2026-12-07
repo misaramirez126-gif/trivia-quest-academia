@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.3.7] - 2026-12-06
+### Improved
+- **Matemática Preuniversitaria (CAEPU 1–9)**: recortadas las alternativas de las 114 imágenes y pasadas como opciones reales de texto en los botones de la app, permitiendo barajarlas libremente sin confusiones.
+
 ## [2.3.6] - 2026-12-06
 ### Fixed
 - Corregido el orden y visualización de alternativas en preguntas con opciones dentro de la imagen (`a)`, `b)`, `c)`, `d)`, `e)`): ya no se barajan ni quedan en blanco, manteniendo la correspondencia exacta `A) -> a)` .. `E) -> e)` con su clave y procedimiento.
