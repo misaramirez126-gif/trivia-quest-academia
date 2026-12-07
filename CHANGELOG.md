@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.4.0] - 2026-12-07
+### Added
+- **Nuevo nombre oficial: UNTUPRO**.
+- **Modo Carrera Turbo (Juego de Carritos)**: disponible en cada banco y por área. Compite contra un Rival IA en una pista animada con Nitro por racha, velocímetro (`km/h`), efectos de sonido de motor/turbo y **Pit-Stop de Repaso Inteligente** (las preguntas falladas se reinsertan automáticamente unas posiciones después para fijarlas más rápido).
+
 ## [2.3.7] - 2026-12-06
 ### Improved
 - **Matemática Preuniversitaria (CAEPU 1–9)**: recortadas las alternativas de las 114 imágenes y pasadas como opciones reales de texto en los botones de la app, permitiendo barajarlas libremente sin confusiones.
