@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.3.6] - 2026-12-06
+### Fixed
+- Corregido el orden y visualización de alternativas en preguntas con opciones dentro de la imagen (`a)`, `b)`, `c)`, `d)`, `e)`): ya no se barajan ni quedan en blanco, manteniendo la correspondencia exacta `A) -> a)` .. `E) -> e)` con su clave y procedimiento.
+
 ## [2.3.5] - 2026-12-06
 ### Added
 - **Procedimientos paso a paso en el 100% de las preguntas**: todas las preguntas de Matemática, RM, Física, Química, Razonamiento Verbal (Analogías, Sinónimos, Antónimos, Tecnolectos, Enunciado Incluido, Lengua) y Cultura General/Ciencias ahora muestran su procedimiento o explicación clara al responder.
