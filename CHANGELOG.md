@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.0] - 2026-12-07
+### Changed
+- **Juego de Carritos en Autopista de 5 Carriles (UNTUPRO)**: ahora las preguntas y sus 5 alternativas (`A`–`E`) aparecen **dentro del juego** bajando por los 5 carriles de la autopista. Conduce o toca el carril correcto, activa **TURBO**, pausa cuando necesites resolver con calma y repite automáticamente las preguntas falladas en el **Pit-Stop**.
+
 ## [2.4.0] - 2026-12-07
 ### Added
 - **Nuevo nombre oficial: UNTUPRO**.
