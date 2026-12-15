@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.5.2] - 2026-12-15
+### Improved
+- Mejorado el espacio y escalado responsivo para imágenes grandes en todos los modos (`.prompt-text img` y `#rg-roads-question` hasta `46vh`), más zoom a pantalla completa al tocar cualquier figura.
+
 ## [2.5.1] - 2026-12-15
 ### Improved
 - En el Modo Carrera (Fase 2 de 5 carriles), la pregunta ahora permanece visible justo encima de los 5 caminos para poder consultarla mientras eliges tu carril.
