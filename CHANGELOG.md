@@ -1,6 +1,10 @@
 # Changelog
 
-## [2.5.0] - 2026-12-07
+## [2.5.1] - 2026-12-15
+### Improved
+- En el Modo Carrera (Fase 2 de 5 carriles), la pregunta ahora permanece visible justo encima de los 5 caminos para poder consultarla mientras eliges tu carril.
+
+## [2.5.0] - 2026-12-15
 ### Changed
 - **Juego de Carritos en Autopista de 5 Carriles (UNTUPRO)**: ahora las preguntas y sus 5 alternativas (`A`–`E`) aparecen **dentro del juego** bajando por los 5 carriles de la autopista. Conduce o toca el carril correcto, activa **TURBO**, pausa cuando necesites resolver con calma y repite automáticamente las preguntas falladas en el **Pit-Stop**.
 
